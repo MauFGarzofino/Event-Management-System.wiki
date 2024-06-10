@@ -1,0 +1,34 @@
+# Definition of Ready
+- Clarity
+   - User story is clearly described with well-defined objectives.
+   - User story must have description, Acceptance criteria and tasks.
+   - User story includes necessary background information and context.
+- Feasibility
+   - User story has been analyzed and is feasible within the current sprint or timeframe.
+   - The task is broken down into manageable subtasks.
+- Estimable
+   - The team has estimated the story points or effort required for the user story.
+   - The estimate is agreed upon by the entire team.
+-Dependencies
+   - All external dependencies are identified and addressed.
+   - Necessary resources (e.g., third-party services, data access) are available.
+- Acceptance Criteria
+  - Acceptance criteria are unambiguous.
+- Documentation
+  - pikes documentation must have title, description what to be research
+
+# Definition of Done
+- Code Quality
+  - Code is written following coding standards and best practices.
+  - Code is peer-reviewed and approved by at least two team members.
+-Testing
+  - Unit tests are written and passing with at least 80% code coverage.
+-Documentation
+  - Code is documented with clear and concise comments.
+  - Spikes documentation must be uploaded to the wiki
+- Functionality
+  - All acceptance criteria defined in the user story are met.
+  - No critical bugs or issues are open.
+- Deployment
+  - Code is merged into the develop branch.
+  - The feature is deployed to the production environment without issues.
