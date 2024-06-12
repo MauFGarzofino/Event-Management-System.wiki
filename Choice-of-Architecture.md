@@ -1,4 +1,4 @@
-#### Hexagonal Architecture
+## Hexagonal Architecture
 Hexagonal Architecture, also known as Ports and Adapters Architecture. The architecture can be broken down into three main layers:
 
 1. **Domain Layer:**
@@ -11,7 +11,7 @@ Hexagonal Architecture, also known as Ports and Adapters Architecture. The archi
    - **Inbound Adapters:** Implementations of inbound ports that convert external inputs into a format understandable by the application services (e.g., controllers, message listeners).
    - **Outbound Adapters:** Implementations of outbound ports that handle communication with external systems (e.g., database repositories, external API clients).
 
-#### Onion Architecture
+## Onion Architecture
 Onion Architecture, emphasizes the importance of the core domain model and minimizes dependencies on the outer layers. The architecture is composed of concentric layers:
 
 1. **Domain Layer:**
@@ -31,7 +31,7 @@ Onion Architecture, emphasizes the importance of the core domain model and minim
    - **User Interfaces:** Provide the means for users to interact with the application.
    - **APIs:** Expose functionality to other systems.
 
-### Why Hexagonal Architecture is Better for the project
+## Why Hexagonal Architecture is Better for the project
 
 1. **Simplicity and Clarity:**
    - **Hexagonal Architecture:** The structure is straightforward, with a clear separation between the core logic (Domain Layer) and the external systems (Infrastructure Layer) through well-defined application services. 
