@@ -44,3 +44,6 @@ Use an Anticorruption Layer when:
 - Protecting your core domain from external complexities
 - Gradually migrating from an old system to a new one
 - Dealing with multiple bounded contexts in a large system
+
+# ACL Flow
+![image](https://github.com/MauFGarzofino/Event-Management-System/assets/89366089/519615e3-b20d-4dd6-a0df-c5e2d336fb82)
